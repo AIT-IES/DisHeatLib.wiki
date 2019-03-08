@@ -1,0 +1,1 @@
+This library is based on the IBPSA library. Thus, the wiki is the same as the [IBPSA wiki](https://github.com/ibpsa/modelica-ibpsa/wiki).
